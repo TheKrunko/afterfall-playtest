@@ -18,8 +18,14 @@ You need a Windows PC with a graphics card. A controller is best; keyboard and m
 
 ## Playing together
 Everybody needs the same version: the launcher tells you when there is a new one.
-One of you chooses "Set out with friends" and sends the others the address that the game shows. The others choose "Join a friend" and type it in.
+One of you chooses "Set out with friends" and sends the others the address and the code that the game shows, for example `84.12.33.7 KQ7-PXM`. The others choose "Join a friend" and type or paste all of it.
 If that does not work, let somebody else set out: not every internet connection lets others in.
+
+## Is it safe?
+- Get the launcher only from this page. I will never send you a program in a chat or a mail: if somebody does, it is not from me.
+- The launcher only installs versions that carry my seal, and checks every byte. It needs no administrator rights, and tells nobody anything about you.
+- The game only talks to the friends you play with. They see your internet address, as in every game without a server in between. So play with people you know.
+- If you set out alone, nobody can reach your game. If you set out with friends, they need your code.
 
 ## Afterwards
 In the menu, choose "Save a test report (.txt)", answer the questions, and send the file from your desktop to the person who invited you. The game never sends anything by itself.
